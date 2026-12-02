@@ -54,6 +54,12 @@ The Anthropic Claude selection includes Claude Sonnet 5, Claude Opus 5, Claude O
 
 Claude Haiku 5.5 runs through cross-region or global inference. Enable "Use cross-region inference" or global inference when you select it.
 
+Amazon Ergo 1.0 is Amazon's newest model. Zoo Code lists it as `amazon.ergo-1.0`. It provides a 1M-token context window, a 131,072-token maximum output, and adjustable reasoning effort (low, medium, high, extra high, max). It is text only and does not accept images.
+
+Ergo runs through cross-region inference only and has no in-region support. Enable "Use cross-region inference" for the US Geo profile (`us.amazon.ergo-1.0`), or enable global inference for the Global profile (`global.amazon.ergo-1.0`). A direct in-region request fails. Zoo Code invokes Ergo at its default effort; the reasoning budget controls in this section apply to Claude models only.
+
+Prompt caching is supported with implicit and explicit caching. Zoo Code adds one system prompt cache point when prompt caching is on. Global CRIS pricing is $1.00 per million input tokens and $3.00 per million output tokens. Cache writes (30-minute TTL) cost $1.25 per million tokens, and cache reads cost $0.03 per million tokens. US CRIS bills $1.10 for input, $3.30 for output, $1.375 for cache writes, and $0.033 for cache reads. See the [AWS Ergo 1.0 model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html).
+
 For the complete, up-to-date model list with IDs and capabilities, see [AWS Bedrock's supported models documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html).
 
 **Important:** Use the *model ID* when configuring Zoo Code, not the model name.
