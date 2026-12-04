@@ -52,6 +52,8 @@ For the complete, up-to-date model list and capabilities, see [OpenAI's models d
 4.  **Select Model:** Choose your desired model from the "Model" dropdown.
 5.  **(Optional) Base URL:** If you need to use a custom base URL, enter the URL. Most people won't need to adjust this.
 
+If you select a model ID that is not in the Zoo Code model list, Zoo Code stops the request with an error. The error names the model ID, and no request leaves Zoo Code with a different model. Select a model from the dropdown instead. When you configure a deployment name, Zoo Code sends that deployment name, so this check does not apply.
+
 ---
 
 ## Advanced Features
