@@ -56,7 +56,7 @@ Claude Haiku 5.5 runs through cross-region or global inference. Enable "Use cros
 
 The Amazon selection includes the Amazon Nova family and Amazon Ergo 1.0 (`amazon.ergo-1.0`). Select Amazon models from the dropdown.
 
-Amazon Ergo 1.0 runs only through the Global or US cross-region inference profile. Enable global inference, or select a US region and enable "Use cross-region inference". Zoo Code does not save the settings for this model without one of these options.
+Amazon Ergo 1.0 requires Global or US cross-region inference. When you select it from the dropdown, enable "Use Global inference (auto-select optimal AWS Region)", or select a US region and enable "Use cross-region inference". Zoo Code blocks Save until this requirement is met. The same rule applies to foundation-model ARNs. If you enter an inference-profile ARN, Zoo Code uses that ARN directly.
 
 For the complete, up-to-date model list with IDs and capabilities, see [AWS Bedrock's supported models documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html).
 
