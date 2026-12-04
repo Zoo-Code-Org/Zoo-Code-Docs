@@ -54,6 +54,10 @@ The Anthropic Claude selection includes Claude Sonnet 5, Claude Opus 5, Claude O
 
 Claude Haiku 5.5 runs through cross-region or global inference. Enable "Use cross-region inference" or global inference when you select it.
 
+The Amazon selection includes the Amazon Nova family and Amazon Ergo 1.0 (`amazon.ergo-1.0`). Select Amazon models from the dropdown.
+
+Amazon Ergo 1.0 requires Global or US cross-region inference. When you select it from the dropdown, enable "Use Global inference (auto-select optimal AWS Region)", or select a US region and enable "Use cross-region inference". Zoo Code blocks Save until this requirement is met. The same rule applies to foundation-model ARNs. If you enter an inference-profile ARN, Zoo Code uses that ARN directly.
+
 For the complete, up-to-date model list with IDs and capabilities, see [AWS Bedrock's supported models documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html).
 
 **Important:** Use the *model ID* when configuring Zoo Code, not the model name.
