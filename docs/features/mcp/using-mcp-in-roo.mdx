@@ -428,6 +428,7 @@ By investing effort in crafting detailed descriptions and potentially augmenting
 Common issues and solutions:
 
 * **Server Not Responding:** Check if the server process is running and verify network connectivity
+* **Project Settings Path Rejected:** Zoo Code rejects project settings writes when `.roo/mcp.json` resolves outside the workspace. Move the target inside the workspace.
 * **Permission Errors:** Ensure proper API keys and credentials are configured in your `mcp_settings.json` (for global settings) or `.roo/mcp.json` (for project settings).
 * **Tool Not Available:** Confirm the server is properly implementing the tool and it's not disabled in settings
 * **Slow Performance:** Try adjusting the network timeout value for the specific MCP server
@@ -557,3 +558,4 @@ This configuration:
 - Points to the MCP server JavaScript file
 
 Using version managers ensures that your MCP servers run with the correct runtime version, regardless of the system's default version, providing consistency across different environments and preventing version conflicts.
+
