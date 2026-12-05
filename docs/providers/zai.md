@@ -6,6 +6,7 @@ keywords:
   - zai
   - zhipu ai
   - glm models
+  - glm-5.4
   - zoo code
   - api provider
   - china ai
@@ -46,6 +47,16 @@ Zoo Code automatically fetches all available models from Z AI's API based on you
 For the complete, up-to-date model list and specifications, see the official provider documentation:
 - **International:** [Z AI model documentation](https://z.ai/model-api)
 - **China Mainland:** [BigModel documentation](https://open.bigmodel.cn/)
+
+### GLM-5.4
+
+`glm-5.4` is Zhipu's flagship Loop Transformer coding and agent model:
+
+- **1M context window** with 128K max output, in place of the previous 128K context default.
+- **Multimodal input:** image, video, text, and file.
+- **Always-on reasoning** with configurable effort (Low/High/Max).
+
+GLM-5.4 is available on the International line (both API and Coding Plan access) and on the China Coding Plan line. It is not part of the China API catalog.
 
 ---
 
