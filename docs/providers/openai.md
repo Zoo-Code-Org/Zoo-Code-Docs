@@ -11,6 +11,8 @@ keywords:
   - official OpenAI API
   - verbosity
   - reasoning effort
+  - custom deployment name
+  - Azure AI Foundry
 ---
 
 # Using OpenAI With Zoo Code
@@ -51,6 +53,14 @@ For the complete, up-to-date model list and capabilities, see [OpenAI's models d
 3.  **Enter API Key:** Paste your OpenAI API key into the "OpenAI API Key" field.
 4.  **Select Model:** Choose your desired model from the "Model" dropdown.
 5.  **(Optional) Base URL:** If you need to use a custom base URL, enter the URL. Most people won't need to adjust this.
+
+### Custom Deployment Name
+
+If your endpoint addresses models by deployment name — for example, gateways such as Azure AI Foundry — enable **"Use custom deployment name"** and enter the deployment name. Zoo Code sends the deployment name as the model in API requests instead of the selected model, while capabilities and pricing still come from the selected model.
+
+<img src="/img/openai/deployment-name-light.png" alt="OpenAI provider settings with Use custom deployment name enabled and a deployment name entered" width="480" />
+
+This setting is optional. Leave it off when your endpoint accepts model names directly.
 
 ---
 

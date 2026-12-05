@@ -1,0 +1,46 @@
+---
+description: Zoo Code 3.100.0 stabilizes long conversations with lower memory use, adds Z.AI GLM-5.4 with a 1M context window and an optional OpenAI custom deployment name, and preserves provider reasoning through Bedrock and Gemini proxy tool calls.
+keywords:
+  - zoo code 3.100.0
+  - glm-5.4
+  - custom deployment name
+  - long conversations
+  - azure ai foundry
+  - release notes
+---
+
+# Zoo Code 3.100.0 Release Notes (2026-12-05)
+
+This release stabilizes long conversations with lower memory use, adds Z.AI GLM-5.4 with a 1M context window and an optional custom deployment name for the native OpenAI provider, and keeps provider reasoning intact through Bedrock and Gemini proxy tool calls.
+
+## Stable Long Conversations
+
+* **Lower memory for large conversation histories**: Fixes an issue where saving a large conversation history could exhaust the extension host heap. Histories now save with far less memory. ([#2722](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2722))
+* **Large streamed tool arguments stay responsive**: Fixes an issue where big streamed tool arguments could freeze the UI, by throttling partial JSON parsing and parsing the final argument in full. ([#2726](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2726))
+* **Bounded history merges and task metrics**: Fixes an issue where history merges and metrics processing could grow without limit on long transcripts, using indexed timestamp buckets and direct usage and cost reads. ([#2728](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2728))
+
+## Models and Provider Controls
+
+* **Z.AI GLM-5.4**: Adds Zhipu's flagship GLM-5.4 coding and agent model with a 1M context window, multimodal input, and always-on reasoning with configurable effort, in place of the previous 128K context default. See [Z AI](/providers/zai) for details. ([#2775](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2775))
+* **Custom deployment name for native OpenAI**: Adds an optional "Use custom deployment name" setting to the OpenAI provider, so gateways such as Azure AI Foundry can address models by deployment name. See [OpenAI](/providers/openai) for details. ([#2507](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2507))
+* **Amazon Ergo 1.0 in Bedrock**: Corrects Amazon Ergo 1.0 routing and prices. The model requires Global inference, or a US region with cross-region inference. See [AWS Bedrock](/providers/bedrock) for details. ([#2815](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2815))
+* **Provider reasoning preserved on Bedrock tool calls**: Fixes an issue where provider reasoning could be lost across Bedrock tool calls; MiniMax thinking-block signatures stay intact. ([#2796](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2796))
+* **Gemini thought signatures preserved through proxy tool calls**: Fixes an issue where Vertex AI rejected the turn after a proxied tool call with an invalid thought signature error. ([#2643](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2643))
+
+## Reliability and Settings
+
+* **One telemetry exception per API error**: Fixes an issue where PostHog captured one exception per retry of the same API error; matching exceptions within a 30-second window now collapse into one. ([#2330](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2330))
+* **Context window field stays editable**: Fixes an issue where clearing the context window field on an unknown OpenAI Compatible model reset it to 128000; the field now stays editable after you clear it. ([#2791](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2791))
+
+## Testing, CI, and Repository Automation
+
+* **Coding-task evaluation framework (in progress)**: Starts the coding-task evaluation framework for contributors, which is still in progress. It grades real Zoo Code runs, repeats them, and compares two commits in one report. ([#2154](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2154))
+* **Coding evaluations from GitHub Actions**: Runs coding evaluations with environment approval for one exact candidate commit, keeps results and traces for 90 days, and treats the report as advisory. ([#2781](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2781))
+* **Dev webview fix for cold Vite cache**: Fixes an issue where the dev webview stayed blank on a cold Vite cache, by keeping extension-host code out of the webview dependency graph. ([#2790](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2790))
+* **Memory-safe Vitest settings for local Docker runs**. ([#2757](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2757))
+* **Focus tracker tests isolated from leaked activations**. ([#2795](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2795))
+* **Release kickoff cron moved to 17:23 UTC**. ([#2768](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2768))
+
+## Housekeeping
+
+* **Merged the previous v3.98.3 release preparation** after its publication; this is prior-release housekeeping, not a 3.100.0 feature. ([#2765](https://github.com/Zoo-Code-Org/Zoo-Code/pull/2765))
