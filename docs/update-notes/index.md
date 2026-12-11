@@ -21,6 +21,12 @@ If you want to live on the edge and try things out before it's released, we have
 
 ---
 
+### Version 3.100
+
+- [3.100.0](/update-notes/v3.100.0) (2026-12-05)
+
+---
+
 ### Version 3.50
 
 - [3.50.0](/update-notes/v3.50.0) (2026-02-19)
