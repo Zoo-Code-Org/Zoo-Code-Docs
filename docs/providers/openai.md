@@ -17,7 +17,7 @@ keywords:
 
 # Using OpenAI With Zoo Code
 
-Zoo Code supports accessing models directly through the official OpenAI API, including the latest GPT-5 family with advanced features like reasoning effort control and verbosity settings.
+Zoo Code supports accessing models directly through the official OpenAI API, including the latest GPT-6 family (for example, GPT-6.3 Astra) with reasoning effort control and verbosity settings.
 
 :::info Want to use a ChatGPT Plus/Pro subscription instead?
 Use the **OpenAI – ChatGPT Plus/Pro** provider to sign in via OAuth (no API key): [OpenAI – ChatGPT Plus/Pro](/providers/openai-chatgpt-plus-pro).
@@ -68,7 +68,16 @@ This setting is optional. Leave it off when your endpoint accepts model names di
 
 ### Reasoning Effort Control
 
-For models that support reasoning (GPT-5, o1, o3, o4 families), you can control how deeply the model thinks:
+For models that support reasoning (GPT-5, GPT-6, o1, o3, o4 families), you can control how deeply the model thinks:
+
+**GPT-6 Models:**
+- `low` - Quick responses with light reasoning
+- `medium` (default) - Balanced reasoning and response time
+- `high` - Deep reasoning for complex problems
+- `xhigh` - Extra deep reasoning
+- `max` - Maximum reasoning for the hardest problems
+
+GPT-6 Astra models always send a reasoning effort. If you select Disable, Zoo Code keeps the model default.
 
 **GPT-5 Models:**
 - `minimal` - Fastest responses with basic reasoning
@@ -85,7 +94,7 @@ Some models have preset reasoning levels that cannot be changed.
 
 ### Verbosity Control
 
-Available for GPT-5 models and select others, verbosity controls the detail level of responses:
+Available for GPT-5 and GPT-6 models and select others, verbosity controls the detail level of responses:
 
 - `low` - Concise, direct responses
 - `medium` (default) - Balanced detail

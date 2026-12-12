@@ -46,8 +46,10 @@ keywords:
 - **Subscription Required:** You need an active ChatGPT Plus or Pro subscription. This provider won't work with free ChatGPT accounts. See [OpenAI's ChatGPT plans](https://openai.com/chatgpt/pricing) for more info.
 - **No API Costs:** Usage through this provider counts against your ChatGPT subscription, not separately billed API usage.
 - **Sign Out:** To disconnect, use the "Sign Out" button in the provider settings.
+- **GPT-6.3 Astra:** Available in this provider's model list for Plus, Pro, Business, Edu, and Enterprise plans, per OpenAI's [GPT-6.3 Astra announcement](https://openai.com/index/introducing-gpt-6-3-astra/).
 
 ## What you can't do (and why)
 
 - **You can't use arbitrary OpenAI API models.** This provider only exposes the models listed in Zoo's Codex model catalog.
+- **You can't use persistent mode.** GPT-6.3 Astra supports persistent mode in Codex, but Zoo Code does not expose it. A Zoo Code task sends many separate requests, and its request and task handling cannot keep one request working for hours.
 - **You can't export/migrate your sign-in state with settings export.** OAuth tokens are stored in VS Code SecretStorage, which isn't included in Zoo's settings export.
