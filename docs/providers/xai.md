@@ -1,5 +1,5 @@
 ---
-description: Configure xAI's Grok models in Zoo Code. Access Grok-4, Grok-3, Grok-2, and vision models with large context windows, reasoning capabilities, and prompt caching.
+description: Configure xAI's Grok models in Zoo Code. Access Grok 4.7, Grok 4.6, Grok 4.5, Grok Code Fast, and vision models with large context windows, reasoning capabilities, and prompt caching.
 keywords:
   - xAI
   - Grok
@@ -37,6 +37,8 @@ xAI is the company behind Grok, a large language model known for its conversatio
 
 Zoo Code supports all Grok models available through xAI's API.
 
+**Grok 4.7** (`grok-4.7`) is xAI's current flagship for coding, agentic tasks, and knowledge work, with a 500K token context window, image input, and configurable reasoning. Input $2.00 and output $6.00 per million tokens below 200K prompt tokens; requests at or above 200K prompt tokens bill at $4.00/$12.00 with cache reads at $1.00. `grok-4.6` carries the same specifications and pricing.
+
 For the complete, up-to-date model list and capabilities, see [xAI's documentation](https://docs.x.ai/docs).
 
 
@@ -53,25 +55,13 @@ For the complete, up-to-date model list and capabilities, see [xAI's documentati
 
 ## Reasoning Capabilities
 
-Grok 3 Mini models feature specialized reasoning capabilities, allowing them to "think before responding" - particularly useful for complex problem-solving tasks.
+Several Grok models can reason before responding. The current Grok 4.5, 4.6, and 4.7 models expose configurable reasoning effort control:
 
-### Reasoning-Enabled Models
+* `grok-4.7` - reasoning effort `low`, `medium`, `high`, or `xhigh` (default `high`)
+* `grok-4.6` - reasoning effort `low`, `medium`, `high`, or `xhigh` (default `high`)
+* `grok-4.5` - reasoning effort `low`, `medium`, or `high` (default `high`)
 
-Several Grok models have reasoning capabilities. However, only the Grok 3 Mini models support configurable reasoning effort control:
-
-* `grok-3-mini` - Supports reasoning effort control
-* `grok-3-mini-fast` - Supports reasoning effort control
-
-Other models (`grok-code-fast-1`, `grok-4.1-fast`, `grok-4`, `grok-3`, `grok-3-fast`) are reasoning-capable but don't expose the `reasoning_effort` parameter.
-
-### Controlling Reasoning Effort
-
-When using reasoning-enabled models, you can control how hard the model thinks with the `reasoning_effort` parameter:
-
-* `low`: Minimal thinking time, using fewer tokens for quick responses
-* `high`: Maximum thinking time, leveraging more tokens for complex problems
-
-Choose `low` for simple queries that should complete quickly, and `high` for harder problems where response latency is less important.
+Older models (`grok-code-fast-1`, `grok-4-1-fast`, `grok-4`, `grok-3`, `grok-3-fast`) are reasoning-capable but don't expose the `reasoning_effort` parameter. Only `grok-3-mini` and `grok-3-mini-fast` among the older models support effort control.
 
 ### Key Features
 
@@ -83,7 +73,7 @@ Choose `low` for simple queries that should complete quickly, and `high` for har
 
 ## Prompt Caching
 
-Prompt caching is available for select Grok models including `grok-code-fast-1`, `grok-4`, `grok-3`, `grok-3-fast`, `grok-3-mini`, and `grok-3-mini-fast`. This feature can reduce costs and improve response times.
+Prompt caching is available for the current Grok 4.5, 4.6, and 4.7 models and for select older models including `grok-code-fast-1`, `grok-4`, `grok-3`, `grok-3-fast`, `grok-3-mini`, and `grok-3-mini-fast`. Cached input on Grok 4.6 and 4.7 costs $0.50 per million tokens below 200K prompt tokens. This feature can reduce costs and improve response times.
 
 ---
 

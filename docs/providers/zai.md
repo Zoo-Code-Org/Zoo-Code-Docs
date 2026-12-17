@@ -58,6 +58,17 @@ For the complete, up-to-date model list and specifications, see the official pro
 
 GLM-5.4 is available on the International line (both API and Coding Plan access) and on the China Coding Plan line. It is not part of the China API catalog.
 
+### GLM-5.3-FlashX
+
+`glm-5.3-flashx` is the ultra‑fast variant of GLM‑5.3‑Flash, serving about 200 tokens per second:
+
+- **1M context window** with 128K max output.
+- **Native multimodal input:** image, video, text, and file.
+- **Always-on reasoning** with configurable effort (Low/High/Max).
+- **Pricing:** input $0.37, output $1.25, cache read $0.075 per million tokens (international API line).
+
+GLM-5.3-FlashX is available on the International line only. Z.ai does not list it on the Coding Plan or the China catalogs yet.
+
 ---
 
 ## Configuration in Zoo Code
