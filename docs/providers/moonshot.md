@@ -30,7 +30,11 @@ Zoo Code supports accessing models through the Moonshot AI API, which provides a
 
 Zoo Code supports all models available through the Moonshot API.
 
-For the complete, up-to-date model list, see [Moonshot's API documentation](https://platform.moonshot.cn/docs).
+**Kimi K3.1 Pro** (`kimi-k3.1-pro`) is the default model: a 3T‑class flagship with native visual understanding, a 1M token context window, and always‑on thinking with configurable effort (low/high/max). Input $2.00, output $10.00, cache read $0.20 per million tokens. `kimi-k3.1-pro-highspeed` offers the same intelligence with roughly 2–3x faster output at $4.00/$20.00 per million tokens.
+
+The K2 series (`kimi-k2-*`) is deprecated for new Moonshot accounts and is scheduled for retirement by the end of December 2026. Use the K3 series for new configurations.
+
+For the complete, up-to-date model list, see [Kimi's model documentation](https://platform.kimi.ai/docs/models).
 
 ---
 
