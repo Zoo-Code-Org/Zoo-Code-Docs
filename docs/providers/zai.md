@@ -58,6 +58,16 @@ For the complete, up-to-date model list and specifications, see the official pro
 
 GLM-5.4 is available on the International line (both API and Coding Plan access) and on the China Coding Plan line. It is not part of the China API catalog.
 
+### GLM-5.3-FlashX-Legal
+
+`glm-5.3-flashx-legal` (GLM-Legal) is a GLM-5.3-FlashX variant optimized for professional legal workflows:
+
+- **Legal domain training** for document understanding, legal reasoning, and task execution, covering legal research, contract review, and legal document drafting.
+- **Multimodal input** (image, video, text, and file), 1M context window, and 128K max output, matching GLM-5.3-FlashX.
+- **Always-on reasoning** with configurable effort (Low/High/Max), billed at the same rates as GLM-5.3-FlashX.
+
+GLM-5.3-FlashX-Legal is documented on the International line. Z.ai pairs it with legal MCP services for the full workflow; see the [GLM-5.3-Flash/FlashX documentation](https://docs.z.ai/guides/vlm/glm-5.3-flash).
+
 ---
 
 ## Configuration in Zoo Code

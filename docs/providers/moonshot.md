@@ -46,4 +46,5 @@ For the complete, up-to-date model list, see [Moonshot's API documentation](http
 ## Tips and Notes
 
 *   **OpenAI-Compatible:** Moonshot uses an OpenAI-compatible API format, making it easy to integrate with Zoo Code.
+*   **K2-Series Deprecation:** Moonshot is retiring the Kimi K2 series (including `kimi-k2.5`, `kimi-k2.6`, and the K2.7 Code models). Accounts registered on or after October 31, 2026 cannot use K2 models, and Moonshot plans to retire all K2-series models by the end of December 2026. Use `kimi-k3.1-pro`, `kimi-k3.1-pro-highspeed`, or `kimi-k3` instead. See the [K3.1 Pro quickstart](https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart) for migration guidance.
 *   **Pricing:** Refer to the Moonshot platform for details on model costs and pricing.

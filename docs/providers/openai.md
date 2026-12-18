@@ -116,6 +116,7 @@ GPT-5 models maintain conversation context efficiently through response IDs, red
 
 ## Tips and Notes
 
+*   **GPT-6 Cyber:** Zoo Code lists OpenAI's cybersecurity model for authorized security work such as vulnerability investigation, reproduction in authorized test environments, and fix verification. OpenAI requires Daybreak Red access and approval for this model; see the [GPT-6 Cyber documentation](https://developers.openai.com/api/docs/models/gpt-6-cyber) and the [Daybreak setup guide](https://developers.openai.com/api/docs/guides/daybreak) before selecting it.
 *   **Pricing:** Refer to the [OpenAI Pricing](https://openai.com/pricing) page for current model costs and discounts, including prompt caching.
 *   **Azure OpenAI Service:** If you'd like to use the Azure OpenAI service, please see our section on [OpenAI-compatible](/providers/openai-compatible) providers.
 *   **Context Optimization:** For GPT-5-Codex, leverage prompt caching by maintaining consistent context across requests to reduce costs significantly.
