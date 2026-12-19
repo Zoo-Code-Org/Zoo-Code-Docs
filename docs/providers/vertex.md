@@ -119,5 +119,6 @@ URL Context and Google Search Grounding options only appear when a Gemini model 
 
 ## Tips and Notes
 
+*   **Claude Fable 5.2 and Claude Mythos 5.2:** Vertex AI serves these Claude models with the `claude-fable-5-2` and `claude-mythos-5-2` model IDs. Mythos 5.2 requires verification from Anthropic. Both models keep adaptive thinking always on, and Zoo Code sends the matching thinking settings for them.
 *   **Permissions:** Ensure your Google Cloud account has the necessary permissions to access Vertex AI and the specific models you want to use.
 *   **Pricing:** Refer to the [Vertex AI pricing](https://cloud.google.com/vertex-ai/pricing) page for details. 
