@@ -17,7 +17,7 @@ keywords:
 
 # Using OpenAI With Zoo Code
 
-Zoo Code supports accessing models directly through the official OpenAI API, including the latest GPT-6 family (for example, GPT-6.3 Astra) with reasoning effort control and verbosity settings.
+Zoo Code supports accessing models directly through the official OpenAI API, including the latest GPT-6 family (for example, GPT-6.3 Astra) and the GPT-5.5/5.4/5.2 Pro models with reasoning effort control and verbosity settings. The Pro models are Responses API only and bill without a cached-input discount; long-context requests above 272K input tokens bill at 2x input and 1.5x output. Models that OpenAI has shut down or scheduled for retirement are marked deprecated in the model catalog and hidden from the model picker.
 
 :::info Want to use a ChatGPT Plus/Pro subscription instead?
 Use the **OpenAI – ChatGPT Plus/Pro** provider to sign in via OAuth (no API key): [OpenAI – ChatGPT Plus/Pro](/providers/openai-chatgpt-plus-pro).
