@@ -53,16 +53,17 @@ For the complete, up-to-date model list and capabilities, see [xAI's documentati
 
 ## Reasoning Capabilities
 
-Grok 3 Mini models feature specialized reasoning capabilities, allowing them to "think before responding" - particularly useful for complex problem-solving tasks.
+Grok 4.3 and newer Grok models feature reasoning capabilities, allowing them to "think before responding" - particularly useful for complex problem-solving tasks.
 
 ### Reasoning-Enabled Models
 
-Several Grok models have reasoning capabilities. However, only the Grok 3 Mini models support configurable reasoning effort control:
+Grok models expose configurable reasoning effort control through the Responses API:
 
-* `grok-3-mini` - Supports reasoning effort control
-* `grok-3-mini-fast` - Supports reasoning effort control
+* `grok-4.7`, `grok-4.6` - effort `low` / `medium` / `high` (default) / `xhigh`
+* `grok-4.5` - effort `low` / `medium` / `high` (default) / `xhigh`
+* `grok-4.3` - effort `none` / `low` (default) / `medium` / `high` / `xhigh`
 
-Other models (`grok-code-fast-1`, `grok-4.1-fast`, `grok-4`, `grok-3`, `grok-3-fast`) are reasoning-capable but don't expose the `reasoning_effort` parameter.
+Older models such as `grok-3-mini` support the `reasoning_effort` parameter on the Chat Completions API; other legacy Grok models are reasoning-capable but don't expose effort control.
 
 ### Controlling Reasoning Effort
 

@@ -13,7 +13,7 @@ keywords:
 
 MiniMax is an OpenAI‑compatible provider. Pick the correct region endpoint, add your API key, and you’re ready to chat.
 
-MiniMax‑M4 is the current flagship model, with MiniMax‑M3 and MiniMax‑M3.1‑Flash also available. All three appear in the model dropdown once a MiniMax API key is configured.
+MiniMax‑M4 is the current flagship model, with MiniMax‑M4‑Highspeed and MiniMax‑M3.1‑Flash also available. MiniMax‑M3 is a legacy model, and the M2 series is deprecated: MiniMax no longer lists it on its models or pricing pages. Current models appear in the model dropdown once a MiniMax API key is configured; deprecated entries stay visible only for existing configurations.
 
 ---
 
