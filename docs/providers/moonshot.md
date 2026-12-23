@@ -47,3 +47,4 @@ For the complete, up-to-date model list, see [Moonshot's API documentation](http
 
 *   **OpenAI-Compatible:** Moonshot uses an OpenAI-compatible API format, making it easy to integrate with Zoo Code.
 *   **Pricing:** Refer to the Moonshot platform for details on model costs and pricing.
+*   **Kimi K3.2 Flash:** This model is Kimi's first Flash model for high-volume, latency-sensitive work. It always uses thinking with five reasoning effort levels (low, medium, high, xhigh, and max), gives a 1M token context window, and accepts image and video input. Flat pay-as-you-go pricing applies: $0.30/$1.20 per million input/output tokens, $0.006 per million cached input tokens. Access is not self-serve yet; you must contact Kimi sales. See [Kimi's K3.2 Flash documentation](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart).
