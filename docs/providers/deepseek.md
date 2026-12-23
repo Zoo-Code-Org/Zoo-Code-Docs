@@ -31,7 +31,7 @@ Zoo Code supports accessing models through the DeepSeek API, including `deepseek
 
 ## Available Models
 
-Zoo Code supports all models available through the DeepSeek API.
+Zoo Code supports all models available through the DeepSeek API. `deepseek-flash` is served by DeepSeek-V4.1-Flash-1214 (released December 14, 2026), DeepSeek's fast multimodal model with image understanding, parallel tool calls, and thinking and non-thinking modes; `deepseek-v4-pro` remains the strongest reasoning and long-context model. Both use 1M-token context windows and peak/off-peak billing, where off-peak rates are half of peak rates.
 
 For the complete, up-to-date model list, see [DeepSeek's API documentation](https://api-docs.deepseek.com/quick_start/pricing).
 
