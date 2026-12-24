@@ -64,13 +64,10 @@ For the complete, up-to-date model list with IDs and capabilities, see [AWS Bedr
 
 ### Model Selection Behavior
 
-Zoo Code sends each request to the model you selected. Keep these rules in mind:
-
-*   **No model selected:** Zoo Code uses the provider default model.
-*   **Model selected from the dropdown:** Zoo Code sends the selected model ID.
-*   **Model ID that is not in the Zoo Code model list:** Zoo Code stops the request with an error. The error names the model ID. No request leaves Zoo Code with a different model, so provider errors always point at the model you selected. Select a model from the dropdown, or wait for a Zoo Code update that adds the model to the list.
-*   **Inference-profile model IDs:** An ID with a region prefix (for example `us.anthropic.claude-sonnet-4-5-20250929-v1:0`) resolves through its base model.
-*   **Custom ARNs:** A non-foundation-model ARN (for example an inference-profile or provisioned-model ARN) is sent as-is, even when it is not in the model list. A foundation-model ARN names a foundation model, and Zoo Code resolves it like a dropdown selection. It fails with the error above when that model is not in the list.
+- If you leave the model field empty, Zoo Code uses the Bedrock default model.
+- The regional catalog lists foundation models available to your account in the selected AWS region. For a catalog entry or a custom foundation-model ARN, Zoo Code sends the model ID in the ARN. The ID can be absent from the Zoo Code model list.
+- You can also enter a model ID directly. For standard model IDs, the inference settings set the routing prefix. Zoo Code removes a typed regional or global prefix before it applies these settings. For example, a typed `us.` prefix does not enable cross-region inference.
+- A custom inference-profile or provisioned-model ARN goes to Bedrock as entered and controls routing.
 
 ---
 

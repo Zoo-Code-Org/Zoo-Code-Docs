@@ -51,6 +51,8 @@ For the complete, up-to-date model list and capabilities, see [xAI's documentati
 
 ---
 
+If the selected model ID is missing from the Zoo Code model list, Zoo Code stops the request and shows the provider and model ID. Select a model from the dropdown or correct the model ID.
+
 ## Reasoning Capabilities
 
 Grok 3 Mini models feature specialized reasoning capabilities, allowing them to "think before responding" - particularly useful for complex problem-solving tasks.

@@ -36,6 +36,8 @@ Zoo Code supports all Gemini models available through Google's API and automatic
 
 For the complete, up-to-date model list and capabilities, see [Google's Gemini models documentation](https://ai.google.dev/models/gemini).
 
+Zoo Code also sends custom IDs that start with `gemini-`. For an ID outside the model list that does not start with `gemini-`, Zoo Code stops the request and shows the model ID. Select a model from the dropdown or correct the model ID.
+
 ### Gemini 4 Argon
 
 [Gemini 4 Argon](https://cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-argon) (`gemini-4-argon`) is Google's flagship reasoning model and the first model in the Gemini 4 family.

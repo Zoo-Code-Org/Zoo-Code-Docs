@@ -39,7 +39,7 @@ Zoo Code supports all models available through Google Cloud Vertex AI, including
 
 For the complete, up-to-date model list and IDs, see [Vertex AI's models documentation](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models).
 
-If you select a model ID that is not in the Zoo Code model list, Zoo Code stops the request with an error. The error names the model ID, and no request leaves Zoo Code with a different model. Select a model from the dropdown instead.
+If the selected model ID is missing from the Zoo Code model list, Zoo Code stops the request and shows the provider and model ID. Select a model from the dropdown or correct the model ID.
 
 ### Gemini 4 Argon
 

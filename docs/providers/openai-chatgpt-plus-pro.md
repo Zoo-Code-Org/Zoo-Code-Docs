@@ -41,6 +41,8 @@ keywords:
 6. Save.
 
 
+If the selected model ID is missing from the Zoo Code model list, Zoo Code stops the request and shows the provider and model ID. Select a model from the dropdown or correct the model ID.
+
 ## Tips and Notes
 
 - **Subscription Required:** You need an active ChatGPT Plus or Pro subscription. This provider won't work with free ChatGPT accounts. See [OpenAI's ChatGPT plans](https://openai.com/chatgpt/pricing) for more info.
