@@ -52,9 +52,6 @@ For the complete, up-to-date model list and capabilities, see [Anthropic's model
 ## Tips and Notes
 
 *   **Claude Fable 5.2:** This model keeps adaptive thinking always on, and it enforces Anthropic's prefix binding rules. Zoo Code sends the documented block binding handling for this model. When Zoo Code truncates or condenses the conversation, Anthropic drops the affected thinking blocks, and the task continues. For details, see [Anthropic's Fable 5.2 documentation](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2).
-*   **Claude Mythos 5.2:** This model is the same model as Claude Fable 5.2, but it has no cyber and biology safeguards. Anthropic gives access only to organizations in its verification programs. It has the same price, context window, and thinking behavior as Fable 5.2, and Zoo Code sends the same adaptive thinking and block binding handling for it. For details, see [Anthropic's Mythos 5.2 documentation](https://platform.claude.com/docs/en/models/mythos-5-2/overview).
-
-<img src="/img/anthropic/claude-mythos-5-2-model-picker.png" alt="Zoo Code Anthropic model picker with the search text mythos and the claude-mythos-5-2 model entry" width="480" />
 *   **Prompt Caching:** Claude models support [prompt caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching), which can significantly reduce costs and latency for repeated prompts.
 *   **Context Window:** Claude models have large context windows (200,000 tokens), allowing you to include a significant amount of code and context in your prompts.
 *   **Pricing:** Refer to the [Anthropic Pricing](https://www.anthropic.com/pricing) page for the latest pricing information.
