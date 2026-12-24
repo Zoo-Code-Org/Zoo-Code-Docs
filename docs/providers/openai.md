@@ -90,6 +90,11 @@ GPT-6 Astra models always send a reasoning effort. If you select Disable, Zoo Co
 - `medium` - Balanced approach
 - `high` - Maximum thinking for complex problems
 
+**Pro Models (`gpt-5.5-pro`, `gpt-5.4-pro`, `gpt-5.2-pro`):**
+- `medium`, `high`, and `xhigh` effort levels
+- Available through the Responses API only, and Zoo Code already uses the Responses API for all OpenAI models
+- Some requests can take several minutes; long tasks benefit from background-friendly settings
+
 Some models have preset reasoning levels that cannot be changed.
 
 ### Verbosity Control

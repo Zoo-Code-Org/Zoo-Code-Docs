@@ -51,9 +51,10 @@ For the complete, up-to-date model list and capabilities, see [Anthropic's model
 
 ## Tips and Notes
 
+*   **Claude Opus 5.6 and Sonnet 5.6:** The newest Claude models use a 1M-token context window with adaptive thinking always on. Zoo Code sends effort-based adaptive thinking for these models and omits manual budget tokens and sampling parameters.
 *   **Claude Fable 5.2:** This model keeps adaptive thinking always on, and it enforces Anthropic's prefix binding rules. Zoo Code sends the documented block binding handling for this model. When Zoo Code truncates or condenses the conversation, Anthropic drops the affected thinking blocks, and the task continues. For details, see [Anthropic's Fable 5.2 documentation](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2).
 *   **Claude Mythos 5.2:** Claude Mythos 5.2 is Claude Fable 5.2 under a gated model ID (`claude-mythos-5-2`). It has the same specifications and pricing as Fable 5.2, and Zoo Code sends the same adaptive thinking and block binding handling. Access requires approval through an Anthropic verification program, so the model appears in the Model dropdown but works only for approved organizations. See [Anthropic's Mythos 5.2 documentation](https://platform.claude.com/docs/en/models/mythos-5-2/overview).
 *   **Prompt Caching:** Claude models support [prompt caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching), which can significantly reduce costs and latency for repeated prompts.
-*   **Context Window:** Claude models have large context windows (200,000 tokens), allowing you to include a significant amount of code and context in your prompts.
+*   **Context Window:** Current Claude models (Opus 4.6 and later, Sonnet 4.6 and later, and the Fable, Mythos, and Haiku 5.5 models) provide a 1M-token context window. Older models provide 200,000 tokens.
 *   **Pricing:** Refer to the [Anthropic Pricing](https://www.anthropic.com/pricing) page for the latest pricing information.
 *   **Rate Limits:** Anthropic has strict rate limits based on [usage tiers](https://docs.anthropic.com/en/api/rate-limits#requirements-to-advance-tier). If you're repeatedly hitting rate limits, consider contacting Anthropic sales or accessing Claude through a different provider like [OpenRouter](/providers/openrouter) or [Requesty](/providers/requesty).
