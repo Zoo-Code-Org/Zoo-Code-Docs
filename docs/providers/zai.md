@@ -58,6 +58,10 @@ For the complete, up-to-date model list and specifications, see the official pro
 
 GLM-5.4 is available on the International line (both API and Coding Plan access) and on the China Coding Plan line. It is not part of the China API catalog.
 
+### GLM-5.3 family
+
+The International API line also serves GLM-5.3 (same 1M context and reasoning controls as GLM-5.4) and the lower-cost GLM-5.3-Flash and GLM-5.3-FlashX variants, all multimodal with always-on reasoning. GLM-5.3 and GLM-5.3-Flash are additionally on the China Coding Plan line. Current international pricing is on the [Z AI pricing page](https://docs.z.ai/guides/overview/pricing) — GLM-5 now bills at $1.00 input / $3.20 output / $0.20 cached input per 1M tokens.
+
 ---
 
 ## Configuration in Zoo Code

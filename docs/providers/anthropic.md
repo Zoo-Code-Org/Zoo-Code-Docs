@@ -33,9 +33,16 @@ Anthropic is an AI safety and research company that builds reliable, interpretab
 
 ## Available Models
 
-Zoo Code supports all Claude models available through Anthropic's API.
+Zoo Code supports all Claude models available through Anthropic's API. The current lineup is Claude Opus 5.6 (released December 21, 2026), Claude Sonnet 5.6, Claude Fable 5.2, and Claude Haiku 5.5, alongside earlier Claude 5.x and 4.x models.
 
 For the complete, up-to-date model list and capabilities, see [Anthropic's model documentation](https://docs.anthropic.com/en/docs/about-claude/models).
+
+### Claude Opus 5.6 and Sonnet 5.6
+
+*   **Claude Opus 5.6** (`claude-opus-5-6`) is built for long-running agentic coding and knowledge work. Adaptive thinking is always on, with effort levels steered by the `effort` parameter (default `medium`).
+*   **Claude Sonnet 5.6** (`claude-sonnet-5-6`) is the speed-and-intelligence balance for everyday work, with the same always-on adaptive thinking.
+*   Both models have a 1M-token context window, 128K max output, text and image input, and 5% cache-read pricing. Opus 5.6 is priced at $4/$20 per million input/output tokens; Sonnet 5.6 at $2/$10.
+*   Claude Sonnet 5 keeps its launch pricing of $2/$10 per million input/output tokens; the previously scheduled September 2026 price increase did not happen.
 
 ---
 

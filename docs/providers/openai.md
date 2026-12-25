@@ -42,6 +42,15 @@ Zoo Code supports all models available through OpenAI's API.
 
 For the complete, up-to-date model list and capabilities, see [OpenAI's models documentation](https://platform.openai.com/docs/models).
 
+### Daybreak Cyber Models
+
+OpenAI's Daybreak program serves two cybersecurity models for authorized security work:
+
+- **GPT-6 Cyber** (`gpt-6-cyber`): Investigates vulnerabilities, reproduces them in an authorized test environment, and verifies fixes. It accepts text and image input, has a 1.05M context window with a 128K output limit, and costs $20 / $100 per million input / output tokens ($40 / $150 above 272K input tokens). It is available to API organizations with Daybreak Red access. It is a Responses API model.
+- **GPT-6.2 Cyber** (`gpt-6.2-cyber`): Investigates vulnerabilities in code and binaries and verifies patches. It accepts text input only, has the same 1.05M context window and 128K output limit, and costs $40 / $200 per million input / output tokens ($80 / $300 above 272K input tokens). It requires Daybreak Red access and approval. It is a Responses API model.
+
+Both models support reasoning tokens. OpenAI does not document a configurable reasoning-effort control for them, so Zoo Code does not send one. Sources: [GPT-6 Cyber](https://developers.openai.com/api/docs/models/gpt-6-cyber) and [GPT-6.2 Cyber](https://developers.openai.com/api/docs/models/gpt-6.2-cyber) model pages.
+
 ---
 
 ## Configuration in Zoo Code

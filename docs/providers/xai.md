@@ -35,7 +35,9 @@ xAI is the company behind Grok, a large language model known for its conversatio
 
 ## Available Models
 
-Zoo Code supports all Grok models available through xAI's API.
+Zoo Code supports all Grok models available through xAI's API. The current text-model lineup is Grok 4.7 (flagship), Grok 4.6, Grok 4.5, and Grok 4.3, plus the Grok 4.20 dated variants, Grok Code Fast, and Grok Build.
+
+Grok 4.7, 4.6, and 4.5 serve a 500K context window; Grok 4.3 serves 1M tokens. Requests at or above 200k prompt tokens bill at double the input, cache, and output rates on Grok 4.3 through 4.7. All four expose configurable `reasoning_effort` from `low` through `xhigh`; Grok 4.3 also accepts `none` and defaults to `low`.
 
 For the complete, up-to-date model list and capabilities, see [xAI's documentation](https://docs.x.ai/docs).
 

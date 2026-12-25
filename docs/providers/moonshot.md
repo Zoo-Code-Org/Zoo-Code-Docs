@@ -28,7 +28,9 @@ Zoo Code supports accessing models through the Moonshot AI API, which provides a
 
 ## Available Models
 
-Zoo Code supports all models available through the Moonshot API.
+Zoo Code supports all models available through the Moonshot API. The current K3 series lineup is Kimi K3.1 Pro (flagship, with a high-speed variant), Kimi K3.2 Flash (Kimi's first Flash model for high-volume, latency-sensitive work — rolling out via [Kimi sales](https://www.kimi.ai/contact-sales)), and Kimi K3. All K3 models have a 1M-token context window, native image and video input, always-on thinking, and automatic TTL context caching.
+
+The K2 series (Kimi K2.5 through K2.7 Code) is deprecated and Moonshot plans to retire it by the end of December 2026.
 
 For the complete, up-to-date model list, see [Moonshot's API documentation](https://platform.moonshot.cn/docs).
 
