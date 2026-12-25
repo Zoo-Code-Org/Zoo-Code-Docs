@@ -48,7 +48,7 @@ For the complete, up-to-date model list and IDs, see [Vertex AI's models documen
 *   **Thinking levels:** Low, Medium (default), and High.
 *   **Caching:** Implicit caching applies automatically to prompt prefixes of 6,144 tokens or more; explicit context caching is not supported.
 *   **Locations:** `global`, `us`, and `eu`.
-*   **Pricing (Standard tier, Global, per 1M tokens):** Input $2.00, output (including thinking tokens) $10.00, cached input $0.10 — promo pricing through November 30, 2026. From December 1, 2026: input $4.00, output $20.00, cached input $0.20. Non-global locations are 10% higher. See the [Vertex AI pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) for details.
+*   **Pricing (Standard tier, Global, per 1M tokens):** Input $4.00, output (including thinking tokens) $20.00, cached input $0.20 — standard pricing since December 1, 2026 (the launch promo through November 30, 2026 has ended). Non-global locations are 10% higher. See the [Vertex AI pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) for details.
 
 ---
 

@@ -1,8 +1,9 @@
 ---
 sidebar_label: Mistral AI
-description: Configure Zoo Code to use Mistral AI models including Codestral for code generation, with support for function calling and vision.
+description: Configure Zoo Code to use Mistral AI models including Mistral 5 Flash and Codestral for code generation, with support for function calling and vision.
 keywords:
   - Mistral AI
+  - Mistral 5 Flash
   - Codestral
   - Zoo Code
   - AI models
@@ -32,9 +33,11 @@ Zoo Code supports accessing models through the Mistral AI API, including both st
 
 ## Available Models
 
-Zoo Code supports all models available through Mistral AI's API.
+Zoo Code supports all models available through Mistral AI's API. The default model is `mistral-5-flash`, Mistral's open-weight flagship for agentic and coding workloads with a 1M context window.
 
 For the complete, up-to-date model list and capabilities, see [Mistral's model documentation](https://docs.mistral.ai/getting-started/models/models_overview/).
+
+> **Note:** Codestral was deprecated by Mistral on November 30, 2026 and will be retired on December 31, 2026. Use Mistral 5 Flash for new configurations.
 
 ---
 
@@ -48,6 +51,8 @@ For the complete, up-to-date model list and capabilities, see [Mistral's model d
 ---
 
 ## Using Codestral
+
+> **Deprecated:** Codestral retires on December 31, 2026 and is no longer the default model. Switch to Mistral 5 Flash for new configurations.
 
 [Codestral](https://docs.mistral.ai/capabilities/code_generation/) is a model specifically designed for code generation and interaction. 
 Only for Codestral you could use different endpoints (Default: codestral.mistral.ai). 
