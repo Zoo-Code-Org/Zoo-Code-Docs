@@ -61,6 +61,12 @@
       "cloud": false
     },
     {
+      "id": "providers/opencode-go",
+      "title": "Opencode Go",
+      "extension": true,
+      "cloud": false
+    },
+    {
       "id": "providers/mistral",
       "title": "Mistral AI",
       "extension": true,
