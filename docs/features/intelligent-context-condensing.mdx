@@ -71,6 +71,10 @@ Zoo Code provides several ways to control and understand the Intelligent Context
 *   **Automatic Threshold:** The threshold slider in "Context" settings allows you to define a percentage (e.g., 80%) of context window usage. Zoo Code will attempt to condense the context automatically when the conversation reaches this level of capacity.
 *   **Custom Prompt:** Modify the prompt used for condensing to better suit your workflow or emphasize what should be preserved.
 *   **Manual Trigger:** A **Condense Context** button is available at the top of the task, positioned to the right of the context bar. This allows you to initiate the context condensing process at any time.
+
+    <img src="/img/intelligent-context-condensing/intelligent-context-condensing-1.png" alt="Manual Condense Context button in expanded task view" width="600" />
+    *The Manual Condense Context button (highlighted with a yellow arrow) is easily accessible for manual control.*
+
 *   **Context bar availability:** The context bar and the percentage indicator appear after Zoo Code knows the context window of the selected model. If that information is not available, Zoo Code hides these indicators. It does not show a placeholder value. The condense button and the cost stay available.
 
     <img src="/img/intelligent-context-condensing/context-bar-model-info-available.png" alt="Context bar and percentage shown in the task header when the model context window is known" width="600" />
@@ -78,9 +82,6 @@ Zoo Code provides several ways to control and understand the Intelligent Context
 
     <img src="/img/intelligent-context-condensing/context-bar-model-info-missing.png" alt="Task header with the context bar hidden when the model context window is not known" width="600" />
     *The indicators stay hidden when the context window is not known. The condense button and the cost remain.*
-
-    <img src="/img/intelligent-context-condensing/intelligent-context-condensing-1.png" alt="Manual Condense Context button in expanded task view" width="600" />
-    *The Manual Condense Context button (highlighted with a yellow arrow) is easily accessible for manual control.*
 
 #### Understanding context condensing activity
 *   **Context Condensing Metrics:** When context condensing occurs, Zoo Code displays:
