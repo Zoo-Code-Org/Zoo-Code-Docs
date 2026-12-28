@@ -31,6 +31,8 @@ Use Kimi's coding models (Kimi K3) through your Kimi Code subscription with OAut
 
 Kimi Code's coding model offers a large context window and up to 32,768 max output tokens. The exact model list is fetched from your account after sign-in; use "Refresh Models" in the provider settings to update it.
 
+**K3.2 Flash**: Kimi Code's new Flash model (`k3.2-flash`) balances speed, cost, and performance, with a 1M-token context window and native image and video input. It is available to Andante / Plus members and above, and Kimi recommends the `high` reasoning effort for everyday tasks. See [Kimi Code's model list](https://www.kimi.com/code/docs/en/kimi-code/models.html).
+
 ---
 
 ## Configuration
