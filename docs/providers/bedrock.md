@@ -100,6 +100,7 @@ This feature is only available for supported Claude models.
 ## Tips and Notes
 
 *   **Claude Fable 5.2 and Claude Mythos 5.2:** Bedrock serves these models with the `anthropic.claude-fable-5-2` and `anthropic.claude-mythos-5-2` model IDs. Enable global inference to use a global profile. For US geographic inference, select a supported US region and enable cross-region inference. Check the [Amazon Bedrock model cards](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-anthropic.html) for other supported geographic profiles. Mythos 5.2 requires verification from Anthropic. Both models keep adaptive thinking always on, and Zoo Code sends the matching thinking settings for them.
+*   **Claude Opus 5.6 and Claude Sonnet 5.6:** Bedrock serves these models with the `anthropic.claude-opus-5-6` and `anthropic.claude-sonnet-5-6` model IDs. Enable global inference to use a global profile (`global.anthropic.claude-opus-5-6` and `global.anthropic.claude-sonnet-5-6`), or select a supported US region and enable cross-region inference. Both models provide a 1M-token context window with adaptive thinking always on, and Zoo Code sends the matching thinking settings for them.
 *   **Permissions:**  Ensure your IAM user or role has the necessary permissions to invoke Bedrock models.  The `bedrock:InvokeModel` permission is required.
 *   **Pricing:**  Refer to the [Amazon Bedrock pricing](https://aws.amazon.com/bedrock/pricing/) page for details on model costs.
 *   **Cross-Region Inference:**  Using cross-region inference may result in higher latency.
