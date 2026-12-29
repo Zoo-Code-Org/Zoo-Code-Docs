@@ -30,6 +30,10 @@ Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic 
 
 ## Available Models
 
+Qwen OAuth serves the curated coding model under the stable alias `coder-model` — Qwen 3.7 Max, an efficient hybrid model with leading coding performance and vision input. Zoo Code selects `coder-model` by default.
+
+The legacy `qwen3-coder-plus` and `qwen3-coder-flash` entries remain available for configurations that target commercial DashScope endpoints.
+
 Qwen3 Coder models feature massive 1M context windows and 65K max output tokens.
 
 For the complete, up-to-date model list, see the Qwen Code provider's model catalog when you configure the provider in Zoo Code.
