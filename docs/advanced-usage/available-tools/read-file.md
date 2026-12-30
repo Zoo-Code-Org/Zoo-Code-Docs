@@ -128,7 +128,8 @@ Multi-file reads are supported. Concurrency and per‑request limits are configu
 - **UI/model constraints**: Concurrency limits and per‑request file counts are configured in the UI; the backend tool doesn’t hard‑enforce a cap.
 - **Image files**: Images are provided as base64 data URLs. High‑resolution images can be large.
   - Default max single image size: 5MB
-  - Default max total image size: 20MB
+  - Default max total image size: 20MB. This limit accumulates across `read_file` calls in the task. A condense resets it, because condensing removes earlier images from context.
+  - When the tool skips a file, the result states the limit and the current total, and suggests fewer or smaller images.
 - **Unsupported binary formats**: Returns a `<binary_file format="ext">Binary file - content not displayed</binary_file>` placeholder.
 - **Token budget**: Content may be truncated to fit remaining token budget; notices indicate how to proceed.
 
@@ -658,7 +659,7 @@ This allows Roo to analyze documentation, visual diagrams, configuration, and sp
   - Prevention: Adjust `maxReadFileLine` in Settings, or prefer targeted ranges on large files.
 
 - Image not displayed
-  - Cause: Model may not support images, or image limits exceeded (5MB per image; 20MB total per request).
+  - Cause: Model may not support images, or image limits exceeded (5MB per image; 20MB total accumulated across reads).
   - Fix: Switch to a vision‑capable model; reduce image size; request fewer/smaller images.
   - Prevention: Keep images within limits and use supported formats (PNG, JPG/JPEG, GIF, WebP, SVG, BMP, ICO, TIFF/TIF, AVIF).
 
