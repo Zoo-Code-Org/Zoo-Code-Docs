@@ -40,6 +40,8 @@ Use the **OpenAI – ChatGPT Plus/Pro** provider to sign in via OAuth (no API ke
 
 Zoo Code supports all models available through OpenAI's API.
 
+The `chat-latest` model ID points to the latest Instant model used in ChatGPT; OpenAI updates the underlying snapshot regularly, so results can change when the snapshot changes. Use a pinned GPT-6 family model for production work.
+
 For the complete, up-to-date model list and capabilities, see [OpenAI's models documentation](https://platform.openai.com/docs/models).
 
 ---

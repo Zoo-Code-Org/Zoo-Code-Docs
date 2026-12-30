@@ -79,6 +79,12 @@
       "cloud": false
     },
     {
+      "id": "providers/opencode-go",
+      "title": "OpenCode Go",
+      "extension": true,
+      "cloud": false
+    },
+    {
       "id": "providers/ollama",
       "title": "Ollama",
       "extension": true,
