@@ -34,6 +34,7 @@ const sidebars: SidebarsConfig = {
             "features/custom-modes",
             "features/enhance-prompt",
             "features/settings-management",
+            "features/telemetry-and-privacy",
             "features/intelligent-context-condensing",
             "features/keyboard-shortcuts",
             "features/marketplace",

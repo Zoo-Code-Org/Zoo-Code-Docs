@@ -253,29 +253,24 @@ Allows Zoo to change between different modes (Code, Architect, etc.) without ask
 
 :::info Subtasks (Risk: Low)
 
-<img src="/img/auto-approving-actions/auto-approving-actions-22.png" alt="Subtasks auto-approve setting with the cross-mode subtasks option" width="550" />
+<img src="/img/auto-approving-actions/auto-approving-actions-22.png" alt="Auto-approve settings with the option to approve subtasks in other modes and help text for turning Mode off" width="488" />
 
-**Setting:** "Always approve creation & completion of subtasks"
+**Subtasks** automatically approves starting a child in the current mode and completing subtasks while **Auto-approve** is on.
 
-**Description:** "Allow creation and completion of subtasks without requiring approval"
+To let Zoo start a child in another mode, turn on **Subtasks**, select **Auto-approve subtasks in other modes**, and click **Save**. The option defaults to off. You can find it in Settings search while **Subtasks** is off and turn on **Subtasks** to make the checkbox available. A child runs with the tools and permissions of its target mode.
 
-**Risk level:** Low
+Turn off **Mode** if you want Zoo to ask before a direct mode switch. Your subtask approvals still work. With **Auto-approve** on, the rules for starting a child are:
 
-Enables Zoo to create and complete subtasks automatically. This relates to workflow organization rather than system access.
+| Child task | Subtasks | Auto-approve subtasks in other modes | Result |
+|-----------|----------|--------------------------------------|--------|
+| Current mode | On | Either | Starts automatically |
+| Another mode | On | Off | Asks for approval |
+| Another mode | On | On | Starts automatically |
+| Any mode | Off | Either | Asks for approval |
 
-**Additional option:**
-- **Include cross-mode subtasks:** Allow Zoo to create subtasks in other modes without approval. Direct mode switches still follow the Mode setting.
+The chat **Auto-approve** menu shows whether subtasks in other modes need approval. Select **Manage cross-mode approval** to open the checkbox in Settings.
 
-A subtask that runs in another mode uses that mode's tools and permissions, so cross‑mode delegation is a separate consent. The option is nested under the subtasks permission: it shows only while Subtasks is enabled, and with Subtasks off every subtask asks regardless. It defaults to off, so a cross‑mode subtask asks for approval until you turn it on.
-
-| Action | Subtasks | Cross-mode subtasks | Result |
-|--------|----------|---------------------|--------|
-| Subtask in the current mode | On | Any | Approved |
-| Subtask in another mode | On | Off (default) | Asks |
-| Subtask in another mode | On | On | Approved |
-| Subtask (any mode) | Off | Any | Asks |
-
-The Mode permission does not take part in this decision: it governs direct mode switches only, so you can auto‑approve cross‑mode subtasks and still get a prompt when Zoo switches modes.
+<img src="/img/auto-approving-actions/auto-approving-actions-23.png" alt="Chat auto-approve menu showing that subtasks in other modes ask for approval and a link to manage cross-mode approval" width="288" />
 :::
 
 ### Command Execution
