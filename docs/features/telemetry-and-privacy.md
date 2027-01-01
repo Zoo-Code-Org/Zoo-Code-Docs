@@ -29,7 +29,7 @@ Zoo Code sends no telemetry until you turn it on. On first use, Zoo Code shows a
 
 *   **Accept** turns telemetry on.
 *   **Decline** keeps telemetry off.
-*   If you close the banner without a choice, your setting stays unset. Zoo Code keeps telemetry off.
+*   The banner stays visible until you choose **Accept** or **Decline**. Telemetry stays off while you decide.
 
 ## Change your choice later
 
