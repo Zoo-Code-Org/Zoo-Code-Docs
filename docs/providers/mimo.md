@@ -38,7 +38,7 @@ Zoo Code supports the following MiMo models:
 |-------|---------------|------------|--------|-------------|
 | `mimo-v2.6-pro` (default) | 1M tokens | 131K tokens | Yes | Flagship omni-modal reasoning model with deep thinking and tool calling |
 | `mimo-v2.6-flash` | 1M tokens | 131K tokens | Yes | Low-cost full-modal reasoning model for high-frequency calls and large-scale tasks |
-| `mimo-v2.6-pro-ultraspeed` | 1M tokens | 131K tokens | Yes | V2.6 Pro performance with up to 20x faster output for latency-sensitive workloads |
+| `mimo-v2.6-pro-ultraspeed` | 1M tokens | 131K tokens | Yes | V2.6 Pro performance with up to 20x faster output for latency-sensitive workloads. Token Plan access requires Pro or Max. |
 
 For the complete, up-to-date model list and capabilities, see [MiMo's API documentation](https://mimo.mi.com/docs/en-US/quick-start/summary/model).
 
@@ -60,4 +60,4 @@ For the complete, up-to-date model list and capabilities, see [MiMo's API docume
 *   **Thinking Mode:** MiMo models support deep thinking mode which is enabled by default. The model reasons through complex problems step by step, improving accuracy on coding and reasoning tasks.
 *   **Tool Calling:** MiMo models support tool calling for agentic workflows. Reasoning content is preserved across multi-turn conversations with tool calls for consistent results.
 *   **Cache Pricing:** Cache reads are available at a discounted rate. Cache writes are currently free for a limited time.
-*   **Retired Models:** Xiaomi retired the V2.5 generation (`mimo-v2.5-pro`, `mimo-v2.5`) on October 21, 2026, and those model IDs no longer work. Existing Zoo Code configurations that still point at a V2.5 model ID fall back to `mimo-v2.6-pro`.
+*   **Retired Models:** Xiaomi retired the V2.5 generation (`mimo-v2.5-pro`, `mimo-v2.5`) on October 21, 2026, and those model IDs no longer work. Zoo Code uses `mimo-v2.6-pro` for saved `mimo-v2.5-pro` selections and `mimo-v2.6-flash` for saved `mimo-v2.5` selections.

@@ -1,10 +1,10 @@
 ---
 sidebar_label: Qwen Code CLI
-description: Access Qwen3 Coder models through OAuth authentication. 1M context windows with automatic token refresh.
+description: Use Qwen 3.7 Max in Zoo Code with Qwen OAuth and automatic token refresh.
 keywords:
   - qwen code
   - qwen cli
-  - qwen3 coder
+  - qwen 3.7 max
   - zoo code
   - api provider
   - oauth
@@ -14,11 +14,11 @@ keywords:
 
 # Qwen Code CLI Provider
 
-Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic token refresh. Features massive 1M token context windows optimized for large codebases.
+Use Qwen 3.7 Max through Qwen OAuth. Zoo Code selects this model by default and refreshes OAuth tokens automatically.
 
 :::info Setup Required
 1. **Install Qwen Client**: Download from the official website
-2. **Authenticate**: Run the client and sign in to create OAuth credentials
+2. **Authenticate**: Run the client and sign in with a Qwen account that has an active Plus or Pro subscription
 3. **Configure in Zoo Code**: Select "Qwen Code CLI API" as your provider
    - Default path `~/.qwen/oauth_creds.json` works automatically
    - Or specify a custom credentials path if needed
@@ -32,9 +32,9 @@ Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic 
 
 Qwen OAuth serves the curated coding model under the stable alias `coder-model` — Qwen 3.7 Max, an efficient hybrid model with leading coding performance and vision input. Zoo Code selects `coder-model` by default.
 
-The legacy `qwen3-coder-plus` and `qwen3-coder-flash` entries remain available for configurations that target commercial DashScope endpoints.
+Zoo Code keeps `qwen3-coder-plus` and `qwen3-coder-flash` for saved profiles.
 
-Qwen3 Coder models feature massive 1M context windows and 65K max output tokens.
+Qwen 3.7 Max supports a 1 million token context window and up to 65,536 output tokens.
 
 For the complete, up-to-date model list, see the Qwen Code provider's model catalog when you configure the provider in Zoo Code.
 
@@ -54,7 +54,6 @@ For the complete, up-to-date model list, see the Qwen Code provider's model cata
 - **OAuth 2.0**: Secure authentication with automatic token refresh
 - **1M Context**: Handle entire codebases in a single conversation
 - **Auto-refresh**: Tokens refresh transparently with 30-second buffer
-- **Free Tier**: 2,000 requests/day and 60 requests/minute with no token limits, available during a promotional period.
 - **Reasoning Support**: Full support for thinking blocks
 
 ---
