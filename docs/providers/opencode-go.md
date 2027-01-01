@@ -52,14 +52,14 @@ Some models are free because they train on your request data. Each model's train
 ## Configuration in Zoo Code
 
 1.  **Open Zoo Code Settings:** Click the gear icon (<Codicon name="gear" />) in the Zoo Code panel.
-2.  **Select Provider:** Choose "OpenCode Go" from the "API Provider" dropdown.
-3.  **Enter API Key:** Paste your Go API key into the "OpenCode Go API Key" field.
+2.  **Select Provider:** Choose "Opencode Go" from the "API Provider" dropdown.
+3.  **Enter API Key:** Paste your Go API key into the "Opencode Go API Key" field.
 4.  **Select Model:** Choose your desired model from the "Model" dropdown.
 
 ---
 
 ## Tips and Notes
 
-*   **Wire formats:** The Go gateway maps every model to one request format. Zoo Code routes each model automatically: Anthropic Messages for Claude, Qwen, and MiniMax M3-class models, OpenAI Responses for GPT Luna, Grok, Muse, and SubQ Savant models, and OpenAI-compatible chat completions for the rest.
+*   **Wire formats:** Zoo Code selects the request format for each model. It uses Anthropic Messages for Claude Haiku 5.5, Qwen 3.6 Plus, Qwen 3.7 Plus and Max, Qwen 3.8 Flash and Max, Qwen4 Max, and MiniMax M2.5, M2.7, and M3. It uses OpenAI Responses for GPT Luna, Grok, Muse, and SubQ Savant models in the Responses routing set. It uses OpenAI-compatible chat completions for the other models, including MiniMax M4 and M3.1 Flash.
 *   **Usage limits:** Go plans share one monthly allowance across paid models, with 5-hour and weekly windows. See [usage limits](https://opencode.ai/docs/go/#usage-limits).
 *   **Pricing:** Token prices per model are listed on the [Go pricing table](https://opencode.ai/console/go#pricing). Zoo Code shows these prices in model cost estimates.
