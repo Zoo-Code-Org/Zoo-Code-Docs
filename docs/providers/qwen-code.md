@@ -14,7 +14,7 @@ keywords:
 
 # Qwen Code CLI Provider
 
-Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic token refresh. Features massive 1M token context windows optimized for large codebases.
+Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic token refresh. Features massive 1M token context windows optimized for large codebases. The newer qwen3-coder-next model uses a 256k context window.
 
 :::info Setup Required
 1. **Install Qwen Client**: Download from the official website
@@ -30,9 +30,13 @@ Access Alibaba's Qwen3 Coder models through OAuth authentication with automatic 
 
 ## Available Models
 
-Qwen3 Coder models feature massive 1M context windows and 65K max output tokens.
+Zoo Code offers three Qwen3 Coder models through this provider:
 
-For the complete, up-to-date model list, see the Qwen Code provider's model catalog when you configure the provider in Zoo Code.
+- **qwen3-coder-plus** - 1M context window. The default model.
+- **qwen3-coder-flash** - 1M context window. Optimized for speed.
+- **qwen3-coder-next** - 256k context window. An experimental coding model.
+
+All models support 65K max output tokens. For the complete, up-to-date model list, see the Qwen Code provider's model catalog when you configure the provider in Zoo Code.
 
 ---
 
