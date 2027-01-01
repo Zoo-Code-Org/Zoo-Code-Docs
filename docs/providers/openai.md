@@ -42,8 +42,8 @@ Zoo Code supports all models available through OpenAI's API.
 
 For the complete, up-to-date model list and capabilities, see [OpenAI's models documentation](https://platform.openai.com/docs/models).
 
-:::info Daybreak Cyber models need approved access
-`gpt-6.2-cyber` and `gpt-6-cyber` are restricted cyber models. Your OpenAI organization needs Daybreak Red access, and `gpt-6.2-cyber` also needs separate model approval. Both models run on the Responses API only. See [OpenAI's Daybreak guide](https://developers.openai.com/api/docs/guides/daybreak).
+:::info GPT-6 Cyber requires Daybreak Red
+To use `gpt-6-cyber`, choose an OpenAI project with Daybreak Red enabled and use credentials from that project. GPT-6 Cyber uses the Responses API. See [OpenAI's Daybreak guide](https://developers.openai.com/api/docs/guides/daybreak).
 :::
 
 ---
