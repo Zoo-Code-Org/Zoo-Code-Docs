@@ -126,7 +126,7 @@ The settings panel mirrors the same permissions with additional context and safe
 
 - Outside‑workspace reads/writes require the corresponding outside‑workspace flags in addition to the base permission.
 - Auto‑approve for MCP tools requires both the global "Always approve MCP tools" and each tool's "Always allow". Resource access honors only the global setting.
-- Mode switching is only auto‑approved when the mode-switch permission is enabled (covers switching to another mode and creating new modes).
+- Mode switching is only auto‑approved when the mode-switch permission is enabled (covers switching to another mode and creating new modes). This permission governs direct mode switches only: a subtask that runs in another mode follows the subtasks permission and its cross‑mode option instead.
 - After auto‑writes, Zoo waits using the global write‑delay control under Settings → Context Management → Diagnostics.
 
 ### Read Operations
@@ -253,6 +253,8 @@ Allows Zoo to change between different modes (Code, Architect, etc.) without ask
 
 :::info Subtasks (Risk: Low)
 
+<img src="/img/auto-approving-actions/auto-approving-actions-22.png" alt="Subtasks auto-approve setting with the cross-mode subtasks option" width="550" />
+
 **Setting:** "Always approve creation & completion of subtasks"
 
 **Description:** "Allow creation and completion of subtasks without requiring approval"
@@ -260,6 +262,20 @@ Allows Zoo to change between different modes (Code, Architect, etc.) without ask
 **Risk level:** Low
 
 Enables Zoo to create and complete subtasks automatically. This relates to workflow organization rather than system access.
+
+**Additional option:**
+- **Include cross-mode subtasks:** Allow Zoo to create subtasks in other modes without approval. Direct mode switches still follow the Mode setting.
+
+A subtask that runs in another mode uses that mode's tools and permissions, so cross‑mode delegation is a separate consent. The option is nested under the subtasks permission: it shows only while Subtasks is enabled, and with Subtasks off every subtask asks regardless. It defaults to off, so a cross‑mode subtask asks for approval until you turn it on.
+
+| Action | Subtasks | Cross-mode subtasks | Result |
+|--------|----------|---------------------|--------|
+| Subtask in the current mode | On | Any | Approved |
+| Subtask in another mode | On | Off (default) | Asks |
+| Subtask in another mode | On | On | Approved |
+| Subtask (any mode) | Off | Any | Asks |
+
+The Mode permission does not take part in this decision: it governs direct mode switches only, so you can auto‑approve cross‑mode subtasks and still get a prompt when Zoo switches modes.
 :::
 
 ### Command Execution
