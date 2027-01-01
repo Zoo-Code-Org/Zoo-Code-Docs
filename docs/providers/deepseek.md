@@ -1,20 +1,19 @@
 ---
 sidebar_label: DeepSeek
-description: Configure DeepSeek's chat and reasoning models in Zoo Code. Access deepseek-chat and deepseek-reasoner for coding and complex reasoning tasks.
+description: Configure DeepSeek's chat and reasoning models in Zoo Code. Access deepseek-flash and deepseek-v4-pro for coding, vision, and complex reasoning tasks.
 keywords:
   - deepseek
-  - deepseek chat
-  - deepseek reasoner
+  - deepseek flash
+  - deepseek v4 pro
   - zoo code
   - api provider
   - reasoning ai
   - coding ai
-  - deepseek r1
 ---
 
 # Using DeepSeek With Zoo Code
 
-Zoo Code supports accessing models through the DeepSeek API, including `deepseek-chat` and `deepseek-reasoner`.
+Zoo Code supports accessing models through the DeepSeek API. The current models are `deepseek-flash` and `deepseek-v4-pro`. DeepSeek still accepts the retired names `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp`. Requests with those names run on DeepSeek-V4.1-Flash-1214 and bill at the Flash price. Use `deepseek-flash` for new configurations.
 
 **Website:** [https://platform.deepseek.com/](https://platform.deepseek.com/)
 
