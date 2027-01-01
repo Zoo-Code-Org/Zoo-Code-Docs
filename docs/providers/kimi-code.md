@@ -29,7 +29,7 @@ Use Kimi's coding models (Kimi K3) through your Kimi Code subscription with OAut
 
 ## Available Models
 
-Kimi Code's coding model offers a large context window and up to 32,768 max output tokens. The exact model list is fetched from your account after sign-in; use "Refresh Models" in the provider settings to update it.
+Kimi Code's coding model offers a 262,144-token context window and up to 131,072 max output tokens. The exact model list is fetched from your account after sign-in; use "Refresh Models" in the provider settings to update it.
 
 ---
 
